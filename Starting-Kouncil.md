@@ -40,7 +40,7 @@ kouncil:
           port: 9092
           jmxPort: 8011
           jmxUser: admin
-          jmxPassword: q1w2e3r4
+          jmxPassword: ********
 
 ```
 
